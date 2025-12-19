@@ -7,7 +7,8 @@ const todos = [
 ];
 
 function getCompletedTodo(todos) {
-  // Start coding here
+  const completed = todos.filter((todo)=> todo.completed === true)
+  return console.log(completed)
 }
 
 getCompletedTodo(todos);
